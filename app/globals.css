@@ -221,10 +221,22 @@ p {
   color: var(--cream);
   white-space: nowrap;
   overflow: hidden;
-  padding: 22px;
+  padding: 22px 0;
   font-weight: 700;
   letter-spacing: 2px;
   font-size: 15px;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.ticker-group {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
 }
 
 .ticker i {

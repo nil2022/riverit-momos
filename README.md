@@ -2,6 +2,8 @@
 
 A Next.js App Router website for **momo — Freshly folded** ("A little fold. A lot of flavour."), featuring a full-bleed looping video hero, a scroll-driven canvas kitchen story, a steamed momo-to-plate transition, a filterable menu, and a persistent demo bag.
 
+![momo — Freshly folded desktop preview](docs/preview.png)
+
 ## Features
 
 - **Full-Bleed Video Hero**: Looping background video (`public/assets/hero-falling.mp4`) with `IntersectionObserver` and document-visibility pause/resume, plus `prefers-reduced-motion` support.
