@@ -80,12 +80,16 @@ export function useCinematicTimeline({
       const headerHeight = headerEl ? headerEl.offsetHeight : 88;
       const viewportHeight = window.innerHeight;
       const range = Math.max(1, story.offsetHeight - (viewportHeight - headerHeight));
-      const progress = clamp((visualY - story.offsetTop + headerHeight) / range, 0, 1);
+
+      // Begin advancing story frames as soon as #story enters the viewport below the red strip,
+      // while keeping the film end aligned with the flying-momo departure at 90% of sticky range.
+      const enterStart = Math.max(0, story.offsetTop - viewportHeight + 120);
+      const filmEnd = story.offsetTop - headerHeight + range * STORY_FILM_PROGRESS_END;
+      const filmProgress = clamp((visualY - enterStart) / Math.max(1, filmEnd - enterStart), 0, 1);
 
       const framePosition = reduced
         ? STORY_START_FRAME
-        : STORY_START_FRAME +
-          Math.min(1, progress / STORY_FILM_PROGRESS_END) * (STORY_END_FRAME - STORY_START_FRAME);
+        : STORY_START_FRAME + filmProgress * (STORY_END_FRAME - STORY_START_FRAME);
 
       drawFrame(Math.round(framePosition));
 
