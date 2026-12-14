@@ -3,6 +3,7 @@
 import { Fragment, useEffect, useRef } from 'react';
 
 const STRIP_KEYWORDS = [
+  'RIVERIT KITCHEN',
   'FRESH FILLINGS',
   'HAPPY LITTLE FOLDS',
   'BIG FLAVOUR',

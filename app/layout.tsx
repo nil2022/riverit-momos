@@ -18,8 +18,8 @@ const dmSerifDisplay = DM_Serif_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'Momo. — A little fold. A lot of flavour.',
-  description: 'A little fold. A lot of flavour. Discover our cinematic momo kitchen.',
+  title: 'Riverit Momos — A little fold. A lot of flavour.',
+  description: 'Riverit Kitchen — A little fold. A lot of flavour. Discover our cinematic momo kitchen.',
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {

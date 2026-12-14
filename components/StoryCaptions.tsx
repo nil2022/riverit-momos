@@ -59,7 +59,7 @@ const CHAPTERS = [
 export function StoryCaptions({ storyCopyRef, panelRefs }: StoryCaptionsProps) {
   return (
     <div className="story-copy" ref={storyCopyRef}>
-      <span className="eyebrow">INSIDE OUR LITTLE KITCHEN</span>
+      <span className="eyebrow">INSIDE RIVERIT’S LITTLE KITCHEN</span>
       <div className="caption-stack">
         {CHAPTERS.map((chapter, index) => (
           <div

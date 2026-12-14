@@ -9,7 +9,7 @@ export function Header({ totalCount, onOpenBag }: HeaderProps) {
   return (
     <header>
       <a className="logo" href="#">
-        momo<span>✳</span>
+        riverit<span>✳</span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#story">Our kitchen</a>
