@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const SITE_URL = process.env.SITE_URL || 'https://riverit-momos.vercel.app';
+const SITE_URL = process.env.SITE_URL ?? '';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

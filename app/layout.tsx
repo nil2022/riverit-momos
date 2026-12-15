@@ -17,10 +17,10 @@ const dmSerifDisplay = DM_Serif_Display({
   display: 'swap',
 });
 
-const SITE_URL = process.env.SITE_URL || 'https://riverit-momos.vercel.app';
+const SITE_URL = process.env.SITE_URL;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  ...(SITE_URL ? { metadataBase: new URL(SITE_URL) } : {}),
   title: 'Riverit Momos — A little fold. A lot of flavour.',
   description:
     'Riverit Kitchen — Freshly folded, happily devoured. Explore steamed, golden fried, smoky tandoori, and chilli gravy veg & chicken momos crafted daily.',
