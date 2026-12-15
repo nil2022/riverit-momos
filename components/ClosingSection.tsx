@@ -120,7 +120,6 @@ export function ClosingSection() {
               >
                 Send note
               </button>
-              <p className="demo">Preview only. No messages are submitted yet.</p>
             </form>
 
             <div
