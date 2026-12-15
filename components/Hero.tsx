@@ -89,10 +89,10 @@ export function Hero() {
           loop
           playsInline
           preload="metadata"
-          poster="/assets/hero-poster.webp"
-          aria-label="Grated vegetables falling into a ceramic bowl"
+          poster="/assets/hero-new-poster.webp"
+          aria-label="Riverit Momos hero video"
         >
-          <source src="/assets/hero-falling.mp4" type="video/mp4" />
+          <source src="/assets/hero-new.mp4" type="video/mp4" />
         </video>
       </div>
       <div className="hero-bottom">

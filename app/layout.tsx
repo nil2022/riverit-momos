@@ -85,7 +85,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${dmSerifDisplay.variable}`}>
+    <html
+      lang="en"
+      className={`${dmSans.variable} ${dmSerifDisplay.variable}`}
+      suppressHydrationWarning
+    >
       <body>{children}</body>
     </html>
   );
